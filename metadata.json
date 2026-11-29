@@ -1,0 +1,6 @@
+{
+  "name": "人偶塑形工坊",
+  "description": "基于参考原画的交互式 3D 动漫角色建模、姿势调整与 Blender (GLB / OBJ / BPY) 导出工坊。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
